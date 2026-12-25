@@ -1,0 +1,72 @@
+# Marantz Consolette MS7000: Bluetooth e ecrã novo
+
+Este projeto dá **Bluetooth** e um **ecrã a cores** a uma Marantz Consolette MS7000, sem estragar nada do que ela já faz. A entrada RCA, o AirPlay e a rádio continuam a funcionar.
+
+> **Estado (25/12/2026): as placas estão desenhadas, mas ainda não foram fabricadas nem testadas. O programa do ESP32 ainda não existe.** Não encomendar antes de fazer a [lista de verificações](#antes-de-encomendar).
+
+## A ideia, sem palavras difíceis
+
+- A Marantz já tem uma entrada para ligar outros aparelhos: a **LINE IN** (as fichas RCA atrás).
+- Pomos uma placa pequena (o **ESP32**) que recebe a música do telemóvel por Bluetooth e a entrega nessa mesma entrada.
+- O ecrã original partiu-se. O ESP32 "ouve" o que a Marantz queria mostrar e desenha-o no ecrã novo.
+
+```mermaid
+flowchart LR
+  T[Telemóvel] -- Bluetooth --> E[Placa do ESP32]
+  R[Entradas RCA] --> P[Plaquinha]
+  E <--> P
+  P --> M[Marantz: amplificador e colunas]
+  M -- o que mostrar --> E
+  E --> L[Ecrã novo]
+```
+
+## Como se vai usar
+
+1. Na Marantz, escolher **LINE IN**: carregar em FUNCTION até aparecer "Source" e rodar o botão grande.
+2. Se houver música nas fichas RCA, ouve-se o RCA. **Com o RCA calado, entra o Bluetooth sozinho.**
+3. Emparelhar um telemóvel: carregar **3 vezes** seguidas no botão **WPS**, atrás.
+4. Apagar todos os telemóveis: 3 vezes para emparelhar e, logo a seguir, **4 vezes**.
+
+*(É assim que está pensado. Falta fazer o programa.)*
+
+## O que há aqui
+
+| Pasta | Para que serve |
+|---|---|
+| [MONTAGEM.md](MONTAGEM.md) | Montar passo a passo |
+| [COMPRAS.md](COMPRAS.md) | O que comprar |
+| [TESTES.md](TESTES.md) | O que medir antes de ligar a corrente |
+| [NOTAS_TECNICAS.md](NOTAS_TECNICAS.md) | Pinos e sinais, para quem percebe |
+| `placas/` | As duas placas em KiCad. Os dois ficheiros `ENCOMENDAR_...zip` são os que se mandam para a fábrica |
+| `imprimir/` | Folha à escala real, para experimentar em papel |
+| `ferramentas/` | Programas usados para estudar o aparelho |
+
+## As duas placas
+
+**Placa do ESP32** (55 × 54 mm): aparafusa atrás do ecrã, no lugar da antiga.
+
+![Placa do ESP32](imagens/placa_em_grande.png)
+
+**Plaquinha** (22,9 × 22,6 mm): fica no meio do cabo que vai das fichas RCA para a Marantz. O cabo que ia à Marantz liga-se primeiro aqui.
+
+![Plaquinha](imagens/kicad_plaquinha_con5.png)
+
+## Antes de encomendar
+
+- [ ] Imprimir `imprimir/prova_papel_rev_L.pdf` a 100 % e experimentar no aparelho
+- [ ] Um cabo JST SH de 1,0 mm e 8 fios entra na ficha CON5 da Marantz
+- [ ] O ecrã chegou e os nomes dos 8 pinos batem certo
+- [ ] As duas filas de furos da placa ESP32 estão a 25,4 mm uma da outra
+- [ ] Medir a peça mais alta da placa ESP32 (a ficha branca da bateria pode ser a mais alta)
+
+## O que já se sabe da avaria
+
+- **Fonte original:** avariou. A cola velha, com humidade, passou a conduzir corrente. Vai uma nova de 24 V (RECOM RACM65S-24SK/277). A placa para ela ainda não está desenhada.
+- **Ecrã original:** partido e em curto. O cabo do vidro partido fica **desligado**.
+- **Entrada RCA:** não tocava porque o cabo fininho do relógio (CON9) estava partido. Com dois fios provisórios tocou bem. Falta o cabo definitivo, U.FL para U.FL.
+
+## Segurança
+
+- Desligar **da tomada** antes de mexer.
+- A fonte trabalha com 230 V. Mesmo desligada, os condensadores podem guardar carga.
+- Trocar o pino 1 de um cabo pode queimar a Marantz. Confirmar sempre com o multímetro.

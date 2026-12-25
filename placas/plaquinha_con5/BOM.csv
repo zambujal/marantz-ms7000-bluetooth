@@ -1,0 +1,7 @@
+﻿Refs,Qtd,Valor,Footprint,Notas
+J1 J2 J3,3,BM08B-SRSS-TB,mz:ACES_50228-008_1x08-1MP_P1.00mm_Vertical,vertical; a JST numera ao contrario
+R1 R2,2,1k,1206,
+R3 R4,2,100,1206,
+R5,1,0 ohm,1206,ponte
+CABO,1,JST SH 1.0 8P ficha nas duas pontas 5 a 10 cm,,J2 a CON5 do Marantz; confirmar pino 1 com pino 1
+CABO ESP32,1,JST SH 1.0 8P com ficha numa ponta 15 a 20 cm,,ficha na J3; fios soldados na J5 da placa do ESP32

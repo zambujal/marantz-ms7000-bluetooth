@@ -1,0 +1,50 @@
+# O que comprar
+
+Não encomendar as placas antes da lista de verificações do [README](README.md).
+
+## Placa do ESP32
+
+| Peça | Quantidade |
+|---|---|
+| ESP32-DEV-KIT-WROVER-IE (Waveshare) | 1 |
+| Ecrã TFT 2,25", 76 × 284, ST7789, 8 pinos (**3,3 V, nunca 5 V**) | 1 |
+| Resistência 0805: 33 Ω | 1 |
+| Resistência 0805: 100 Ω | 4 |
+| Resistência 0805: 330 Ω | 1 |
+| Resistência 0805: 1 kΩ | 5 |
+| Resistência 0805: 10 kΩ | 2 |
+| Resistência 0805: 470 kΩ | 1 |
+| Condensador 0805: 100 nF | 3 |
+| Condensador 0805: 10 nF | 1 |
+| Condensador 1206: 22 µF, 10 V, até 1,8 mm de altura | 1 |
+| Díodo B5819W, SOD-123 (**não** usar SS34, é alto demais) | 1 |
+| Transístor AO3400A | 1 |
+| LED azul de 3 mm | 1 |
+| Barra de 19 pinos macho, passo 2,54 mm (costuma vir com o ESP32) | 2 |
+| Ficha da fita ACES 50654-01041-001 | **já tirada da placa velha** |
+
+## Plaquinha
+
+| Peça | Quantidade |
+|---|---|
+| Ficha JST BM08B-SRSS-TB | 3 |
+| Resistência 1206: 1 kΩ | 2 |
+| Resistência 1206: 100 Ω | 2 |
+| Resistência 1206: 0 Ω | 1 |
+
+## Cabos
+
+| Cabo | Quantidade |
+|---|---|
+| JST SH 1,0 mm, 8 fios, ficha **nas duas pontas**, 5 a 10 cm | 1 |
+| JST SH 1,0 mm, 8 fios, ficha **numa ponta**, 15 a 20 cm | 1 |
+| Cabo U.FL para U.FL, 50 Ω (comprimento por medir) | 1 |
+| Fio fino de 28 ou 30 AWG | um pouco |
+
+Convém comprar umas peças a mais: são pequenas e perdem-se.
+
+## Se o cabo SH não entrar na CON5
+
+As fichas da Marantz são ACES e as nossas JST. As medidas batem, e a DigiKey dá a ACES 50228-0084N-001 como substituta da JST BM08B-SRSS-TB, mas ainda ninguém experimentou.
+
+Plano B, sem mexer na placa da Marantz: cortar ao meio o cabo original das fichas RCA. A ponta com a ficha branca continua a entrar na CON5 e os fios dela soldam-se em **MARANTZ CON5**. A outra metade solda-se em **DA PLACA RCA**.
