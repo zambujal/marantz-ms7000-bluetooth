@@ -14,4 +14,6 @@ R15,1,470k,R_0805,
 R7 R8 R9 R10 R16,5,1k,R_0805,
 R3 R4 R5 R6,4,100,R_0805,
 U1,1,ESP32-DEV-KIT-WROVER-IE,ESP32-DEV-KIT_Fichas,"mais 2 barras de pinos macho 1x19 passo 2,54 (vem no saco 1x20: cortar 1). So depois de ver o espaco: 2 socket baixos 1x19 de 5 mm"
-FIOS,,28 AWG,,"LCD 8, plaquinha 8 (cabo JST SH de uma ficha), WPS 1"
+J4 J6,2,BM08B-SRSS-TB,JST SH 8 vias vertical,"J4 = cabo da plaquinha, J6 = cabo do LCD"
+J7,1,BM03B-SRSS-TB,JST SH 3 vias vertical,"WPS (pino 1) e GND (pino 3); o pino 2 nao se usa"
+CABOS,,JST SH 1.0 com fios cravados,,"plaquinha-J4: 8 vias ficha nas duas pontas; J6-LCD: 8 vias; J7-TP64: 3 vias"

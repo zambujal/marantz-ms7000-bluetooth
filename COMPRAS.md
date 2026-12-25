@@ -21,6 +21,8 @@ Não encomendar as placas antes da lista de verificações do [README](README.md
 | Transístor AO3400A | 1 |
 | LED azul de 3 mm | 1 |
 | Barra de 19 pinos macho, passo 2,54 mm (costuma vir com o ESP32) | 2 |
+| Ficha JST BM08B-SRSS-TB (plaquinha e LCD) | 2 |
+| Ficha JST BM03B-SRSS-TB (WPS) | 1 |
 | Ficha da fita ACES 50654-01041-001 | **já tirada da placa velha** |
 
 ## Plaquinha
@@ -36,10 +38,13 @@ Não encomendar as placas antes da lista de verificações do [README](README.md
 
 | Cabo | Quantidade |
 |---|---|
-| JST SH 1,0 mm, 8 fios, ficha **nas duas pontas**, 5 a 10 cm | 1 |
-| JST SH 1,0 mm, 8 fios, ficha **numa ponta**, 15 a 20 cm | 1 |
+| JST SH 1,0 mm, 8 fios, 15 cm, ficha **nas duas pontas** (plaquinha à CON5, plaquinha ao ESP32) | 2 |
+| JST SH 1,0 mm, 8 fios, ficha **numa ponta** (LCD) | 1 |
+| JST SH 1,0 mm, 3 fios, ficha **numa ponta** (WPS) | 1 |
 | Cabo U.FL para U.FL, 50 Ω (comprimento por medir) | 1 |
 | Fio fino de 28 ou 30 AWG | um pouco |
+
+Os cabos SH saem todos de um kit de fios já cravados nas duas pontas, com fichas de 3 a 12 pinos.
 
 Convém comprar umas peças a mais: são pequenas e perdem-se.
 

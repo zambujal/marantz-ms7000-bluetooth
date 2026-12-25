@@ -1,8 +1,8 @@
-MARANTZ MS7000 - PLACA BLUETOOTH ESP32 - rev L (25/12/2026)
+MARANTZ MS7000 - PLACA BLUETOOTH ESP32 - rev M (25/12/2026)
 55 x 54 mm, 2 camadas, 1,6 mm. Aparafusa nos 4 apoios pequenos do suporte de plastico do ecra.
 
 NAO ENCOMENDAR AINDA. Falta:
-- experimentar a folha imprimir/prova_papel_rev_L.pdf no sitio: furos, pino, fita, e os 11,5 mm para la da borda do LED
+- experimentar a folha prova_papel_rev_M.pdf no sitio: furos, pino, fita, e os 11,5 mm para la da borda do LED
 - um cabo JST SH 1,0 mm de 8 vias entrar na CON5 (aparelho desligado da corrente)
 - LCD na mao: confirmar os nomes dos 8 pinos
 - com a placa ESP32 na mao: as duas filas a 25,4 mm uma da outra, e a altura da peca mais alta dela
@@ -16,7 +16,7 @@ Cortar rentes as pontas dos pinos do lado do plastico.
 MONTAGEM
 1. Soldar as pecas pequenas e a ficha da fita: lado CONTACTOS virado para o ESP32, AZUL para o outro lado.
 2. LED azul de 3 mm: entra pelo lado do plastico, soldado atras. Pista quadrada = K (perna curta).
-3. Soldar os fios e as 2 barras de pinos 1x19. Aparafusar a placa ao plastico (parafusos de 2 mm).
+3. Soldar as 3 fichas SH (J4, J6, J7) e as 2 barras de pinos 1x19. Aparafusar a placa ao plastico (parafusos de 2 mm).
 4. Programar e testar o ESP32 antes de o soldar.
 5. ESP32 com o modulo para FORA e o USB do lado da seta: 5V com 5V, 3V3 com 3V3, CLK com CLK, GND com GND.
    Soldado nas barras: cerca de 9 mm de altura total (com o modulo como peca mais alta).
@@ -28,14 +28,15 @@ PLAQUINHA rev F (pasta ../plaquinha_con5, 22,9 x 22,6 mm, junto a CON5). Encomen
     J1  recebe o cabo original da placa RCA. Ponto = pino 1.
     J2  cabo JST SH 1,0 8P com ficha nas duas pontas, 5 a 10 cm, para a CON5.
         PINO 1 COM PINO 1. Confirmar por continuidade: trocado = 3,3 V em curto a massa.
-    J3  cabo JST SH 1,0 8P com ficha numa ponta, 15 a 20 cm; os fios soldam-se na J5 da placa do ESP32.
+    J3  cabo JST SH 1,0 8P com ficha nas duas pontas, 15 cm, para a J4 da placa do ESP32. Pino 1 com pino 1.
     R1 a R5 sao 1206. R5 e uma ponte de 0 ohm. O RCA toca por R1 mesmo sem a placa do ESP32.
-J5  8 fios da J3 da plaquinha, pela ordem escrita: RCA 5V GND GND SOM BCK LRC GND. Trocado = 5 V no LRC: medir antes.
+J4  cabo da plaquinha: 1 RCA, 2 5V, 3 GND, 4 GND, 5 SOM, 6 BCK, 7 LRC, 8 GND. Trocado = 5 V no LRC: medir antes.
+    J5 = os mesmos 8 sinais em furos, de reserva.
     O RCA precisa do cabo do relogio MCLK (CON9 do Marantz a CON9 da placa RCA) reparado.
 J2  fita de 10 vias, no sitio e na posicao da original. "1" = pino 1.
 J9  reserva: GND=TP43 3V3=TP44 SDA=TP39 SCL=TP40 RST=TP41 LED=TP42. Nesse caso nao montar J2, R9 e R10.
-J3  LCD, 8 fios: GND, 3V3 (VCC, NUNCA 5 V), SCL, SDA, RES, DC, CS, BLK
-J8  WPS: um so fio, ao TP64. GND (TP82) opcional.
+J6  cabo do LCD; J3 = os mesmos sinais em furos, de reserva. Pela ordem: GND, 3V3 (VCC, NUNCA 5 V), SCL, SDA, RES, DC, CS, BLK
+J7  WPS: pino 1 ao TP64, pino 3 = GND, pino 2 livre. J8 = reserva em furos. Basta o fio do pino 1; o GND (TP82) e opcional.
 D1  B5819W (SOD-123): a risca vai para a pista marcada RISCA (+5V). SS34 nao, e alto demais.
 R12 nao montar (so se o LCD acender com BLK a 1: ai monta-se R12 em vez de R11)
 
