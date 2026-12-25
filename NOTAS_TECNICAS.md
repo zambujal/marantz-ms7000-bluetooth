@@ -66,7 +66,7 @@ Referências com o mesmo módulo: [hack-calc](https://github.com/adithya-in/hack
 
 ## Versões
 
-- Placa do ESP32: **rev M**
-- Plaquinha: **rev F**
+- Placa do ESP32: **rev N**
+- Plaquinha: **rev G**
 
 Verificado em KiCad 7: tudo ligado e sem curtos. Ainda sem teste em placa real.

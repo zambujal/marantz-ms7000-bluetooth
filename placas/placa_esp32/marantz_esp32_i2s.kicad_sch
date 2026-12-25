@@ -7,7 +7,7 @@
   (title_block
     (title "Marantz MS7000 - Bluetooth ESP32 no Line In")
     (date "2026-12-25")
-    (rev "M")
+    (rev "N")
   )
 
   (lib_symbols
@@ -1763,7 +1763,7 @@
     (effects (font (size 1.6 1.6)) (justify left top))
     (uuid 40685306-cf53-4977-8ebf-010beca9d5a2)
   )
-  (text "ESQUEMA rev M. Nao fabricar antes de ter o LCD na mao e da prova em papel no plastico.\nPlaca 55 x 54 mm nos 4 apoios pequenos do plastico (40 x 27 mm, POR CONFIRMAR)."
+  (text "ESQUEMA rev N. Nao fabricar antes de ter o LCD na mao e da prova em papel no plastico.\nPlaca 55 x 54 mm nos 4 apoios pequenos do plastico (40 x 27 mm, POR CONFIRMAR)."
     (at 150 262 0)
     (effects (font (size 1.6 1.6)) (justify left top))
     (uuid e278aca4-b12c-4fc0-b1cd-0da8f59bfbde)

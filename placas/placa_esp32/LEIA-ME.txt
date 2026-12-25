@@ -1,8 +1,8 @@
-MARANTZ MS7000 - PLACA BLUETOOTH ESP32 - rev M (25/12/2026)
+MARANTZ MS7000 - PLACA BLUETOOTH ESP32 - rev N (25/12/2026)
 55 x 54 mm, 2 camadas, 1,6 mm. Aparafusa nos 4 apoios pequenos do suporte de plastico do ecra.
 
 NAO ENCOMENDAR AINDA. Falta:
-- experimentar a folha prova_papel_rev_M.pdf no sitio: furos, pino, fita, e os 11,5 mm para la da borda do LED
+- experimentar a folha prova_papel_rev_N.pdf no sitio: furos, pino, fita, e os 11,5 mm para la da borda do LED
 - um cabo JST SH 1,0 mm de 8 vias entrar na CON5 (aparelho desligado da corrente)
 - LCD na mao: confirmar os nomes dos 8 pinos
 - com a placa ESP32 na mao: as duas filas a 25,4 mm uma da outra, e a altura da peca mais alta dela
@@ -24,7 +24,7 @@ MONTAGEM
    Depois de soldado tapa os 2 parafusos do lado do LED.
 
 LIGACOES
-PLAQUINHA rev F (pasta ../plaquinha_con5, 22,9 x 22,6 mm, junto a CON5). Encomenda-se em separado. COBRE SO POR CIMA.
+PLAQUINHA rev G (pasta ../plaquinha_con5, 22,9 x 22,6 mm, junto a CON5). Encomenda-se em separado. COBRE SO POR CIMA.
     J1  recebe o cabo original da placa RCA. Ponto = pino 1.
     J2  cabo JST SH 1,0 8P com ficha nas duas pontas, 5 a 10 cm, para a CON5.
         PINO 1 COM PINO 1. Confirmar por continuidade: trocado = 3,3 V em curto a massa.

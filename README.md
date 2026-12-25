@@ -53,7 +53,7 @@ flowchart LR
 
 ## Antes de encomendar
 
-- [ ] Imprimir `imprimir/prova_papel_rev_M.pdf` a 100 % e experimentar no aparelho
+- [ ] Imprimir `imprimir/prova_papel_rev_N.pdf` a 100 % e experimentar no aparelho
 - [ ] Um cabo JST SH de 1,0 mm e 8 fios entra na ficha CON5 da Marantz
 - [ ] O ecrã chegou e os nomes dos 8 pinos batem certo
 - [ ] As duas filas de furos da placa ESP32 estão a 25,4 mm uma da outra
