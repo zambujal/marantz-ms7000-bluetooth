@@ -53,3 +53,25 @@ Convém comprar umas peças a mais: são pequenas e perdem-se.
 As fichas da Marantz são ACES e as nossas JST. As medidas batem, e a DigiKey dá a ACES 50228-0084N-001 como substituta da JST BM08B-SRSS-TB, mas ainda ninguém experimentou.
 
 Plano B, sem mexer na placa da Marantz: cortar ao meio o cabo original das fichas RCA. A ponta com a ficha branca continua a entrar na CON5 e os fios dela soldam-se em **MARANTZ CON5**. A outra metade solda-se em **DA PLACA RCA**.
+
+## Lista para a TME (colar no Quick Buy)
+
+```
+BM08B-SRSS-TB 7
+BM03B-SRSS-TB 2
+CL31A226KAHNNNE 2
+1N5819HW-7-F 5
+AO3400A 5
+CL21B104KBCNNNC 10
+CC0805KRX7R9BB103 10
+L-934QBC-D 3
+SMD0805-33R-1% 100
+SMD0805-100R-1% 100
+SMD0805-330R-1% 100
+SMD0805-1K-1% 100
+SMD0805-10K-1% 100
+SMD0805-470K-1% 100
+SMD1206-1K-1% 100
+SMD1206-100R-1% 100
+SMD1206-0R 100
+```
