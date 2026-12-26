@@ -13,7 +13,7 @@ Neste aparelho havia três avarias. Nenhuma era nas colunas nem no amplificador.
 | Sintoma | Causa | Solução |
 |---|---|---|
 | **Não liga, nem dá sinal de vida** | A fonte de alimentação avariou | Fonte nova (ver abaixo) |
-| **Ecrã apagado**, mas a luz azul acende | O vidro do ecrã partiu e ficou em curto-circuito | Ecrã novo, ou o ecrã a cores deste projeto (ver abaixo) |
+| **Ecrã apagado**, mas a luz azul acende | O ecrã OLED avariou: entrou em curto-circuito | Ecrã novo, ou o ecrã a cores deste projeto (ver abaixo) |
 | **Entrada RCA (LINE IN) muda** | Um cabinho interno muito fino estava partido | Cabo novo, com fichas U.FL nas duas pontas |
 
 Se a sua não liga, **comece pela fonte**. É a avaria mais provável e a mais fácil de confirmar.
@@ -38,18 +38,18 @@ Na parte da fonte que trabalha com 230 V, isto acaba em curto-circuito. Foi o qu
 
 **Como tirar:** com o aparelho fora da tomada, raspar com um palito ou uma espátula de plástico e limpar o resto com álcool isopropílico. Não usar ferramentas de metal sobre as pistas.
 
-## O ecrã que se parte
+## O ecrã que entra em curto
 
-O ecrã original é um **OLED** pequeno e estreito, de vidro fino, que mostra letras azuis (RiTdisplay RGC24128022WR001, de 128 × 22 pontos; peça Marantz 924173100200S).
+O ecrã original é um **OLED** pequeno e estreito (RiTdisplay RGC24128022WR001, de 128 × 22 pontos; peça Marantz 924173100200S).
 
-Neste aparelho o vidro estava **partido**. Um OLED partido não se limita a deixar de mostrar imagem: aqui ficou em **curto-circuito** na alimentação de 12 V do ecrã.
+Neste aparelho o OLED **entrou em curto-circuito** na sua alimentação de 12 V. O vidro não está partido: por fora o ecrã parece bom, mas não acende.
 
 **Como reconhecer:** o ecrã fica todo preto, mas a **luz azul** do logótipo acende, porque tem alimentação à parte. O aparelho funciona na mesma, só não mostra nada.
 
 **O que fazer:**
 
-- **Desligar a fita do vidro partido** da plaquinha do ecrã (ficha CN1) e deixá-la desligada. Assim o curto-circuito sai do caminho.
-- O vidro não tem arranjo. As peças à volta dele estavam boas.
+- **Desligar a fita do OLED avariado** da plaquinha do ecrã (ficha CN1) e deixá-la desligada. Assim o curto-circuito sai do caminho.
+- O OLED não tem arranjo. As peças à volta dele foram medidas e estavam boas.
 - **Ecrã original novo:** encontrou-se à venda na pieces-electro.com, referência H153189, por 57,90 €, por encomenda.
 - **Ou o ecrã a cores deste projeto:** um LCD de 2,25" que cabe no mesmo sítio e custa menos. Precisa da placa do ESP32, que "ouve" o que a Marantz queria mostrar e o desenha no ecrã novo.
 

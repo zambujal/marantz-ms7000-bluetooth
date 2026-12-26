@@ -13,7 +13,7 @@ Cet appareil avait trois pannes. Aucune ne touchait les haut-parleurs ni l'ampli
 | Symptôme | Cause | Solution |
 |---|---|---|
 | **Ne s'allume pas, aucun signe de vie** | L'alimentation est en panne | Alimentation neuve (voir plus bas) |
-| **Écran éteint**, mais la lumière bleue s'allume | La vitre de l'écran s'est cassée et s'est mise en court-circuit | Écran neuf, ou l'écran couleur de ce projet (voir plus bas) |
+| **Écran éteint**, mais la lumière bleue s'allume | L'écran OLED est en panne : il s'est mis en court-circuit | Écran neuf, ou l'écran couleur de ce projet (voir plus bas) |
 | **Entrée RCA (LINE IN) muette** | Un petit câble interne très fin était cassé | Câble neuf, avec des fiches U.FL aux deux bouts |
 
 Si la vôtre ne s'allume pas, **commencez par l'alimentation**. C'est la panne la plus probable et la plus facile à confirmer.
@@ -38,18 +38,18 @@ Dans la partie de l'alimentation qui travaille en 230 V, cela finit en court-cir
 
 **Comment l'enlever :** appareil débranché de la prise, gratter avec un cure-dent ou une spatule en plastique, puis nettoyer le reste à l'alcool isopropylique. Pas d'outil métallique sur les pistes.
 
-## L'écran qui se casse
+## L'écran qui se met en court-circuit
 
-L'écran d'origine est un petit **OLED** étroit, en verre fin, qui affiche des lettres bleues (RiTdisplay RGC24128022WR001, 128 × 22 points ; pièce Marantz 924173100200S).
+L'écran d'origine est un petit **OLED** étroit (RiTdisplay RGC24128022WR001, 128 × 22 points ; pièce Marantz 924173100200S).
 
-Sur cet appareil, la vitre était **cassée**. Un OLED cassé ne se contente pas de ne plus rien afficher : ici, il s'est mis en **court-circuit** sur l'alimentation 12 V de l'écran.
+Sur cet appareil, l'OLED s'est mis en **court-circuit** sur son alimentation 12 V. Le verre n'est pas cassé : de l'extérieur l'écran a l'air intact, mais il ne s'allume pas.
 
 **Comment le reconnaître :** l'écran reste tout noir, mais la **lumière bleue** du logo s'allume, car elle a sa propre alimentation. L'appareil marche quand même, il n'affiche simplement rien.
 
 **Que faire :**
 
-- **Débrancher la nappe de la vitre cassée** de la petite carte de l'écran (prise CN1) et la laisser débranchée. Le court-circuit est ainsi écarté.
-- La vitre ne se répare pas. Les pièces autour d'elle étaient en bon état.
+- **Débrancher la nappe de l'OLED en panne** de la petite carte de l'écran (prise CN1) et la laisser débranchée. Le court-circuit est ainsi écarté.
+- L'OLED ne se répare pas. Les pièces autour de lui ont été mesurées et étaient en bon état.
 - **Écran d'origine neuf :** on l'a trouvé en vente chez pieces-electro.com, référence H153189, à 57,90 €, sur commande.
 - **Ou l'écran couleur de ce projet :** un LCD de 2,25" qui tient au même endroit et coûte moins cher. Il a besoin de la carte ESP32, qui « écoute » ce que la Marantz voulait afficher et le dessine sur le nouvel écran.
 

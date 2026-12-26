@@ -10,7 +10,7 @@ Este projeto dá **Bluetooth** e um **ecrã a cores** a uma Marantz Consolette M
 
 - A Marantz já tem uma entrada para ligar outros aparelhos: a **LINE IN** (as fichas RCA atrás).
 - Pomos uma placa pequena (o **ESP32**) que recebe a música do telemóvel por Bluetooth e a entrega nessa mesma entrada.
-- O ecrã original partiu-se. O ESP32 "ouve" o que a Marantz queria mostrar e desenha-o no ecrã novo.
+- O ecrã original avariou. O ESP32 "ouve" o que a Marantz queria mostrar e desenha-o no ecrã novo.
 
 ```mermaid
 flowchart LR
@@ -37,7 +37,7 @@ Os guias existem em português e em francês.
 
 | Ficheiro ou pasta | Para que serve |
 |---|---|
-| [REPARACAO.md](REPARACAO.md) | **Reparar uma Consolette:** as avarias, a resina da fonte, o ecrã que se parte e a fonte nova, sem linguagem técnica |
+| [REPARACAO.md](REPARACAO.md) | **Reparar uma Consolette:** as avarias, a resina da fonte, o ecrã que entra em curto e a fonte nova, sem linguagem técnica |
 | [MONTAGEM.md](MONTAGEM.md) | Montar passo a passo |
 | [COMPRAS.md](COMPRAS.md) | O que comprar |
 | [TESTES.md](TESTES.md) | O que medir antes de ligar a corrente |
@@ -67,7 +67,7 @@ Os guias existem em português e em francês.
 ## O que já se sabe da avaria
 
 - **Fonte original:** avariou. A cola velha, com humidade, passou a conduzir corrente. Vai uma nova de 24 V, RECOM RACM65S-24SK/277, comprada na Bürklin (artigo 33C6388). A placa para ela ainda não está desenhada. Mais em [REPARACAO.md](REPARACAO.md).
-- **Ecrã original:** partido e em curto. O cabo do vidro partido fica **desligado**.
+- **Ecrã original:** o OLED entrou em curto-circuito (o vidro não está partido). A fita do OLED avariado fica **desligada**.
 - **Entrada RCA:** não tocava porque o cabo fininho do relógio (CON9) estava partido. Com dois fios provisórios tocou bem. Falta o cabo definitivo, U.FL para U.FL.
 - **Standby:** com o botão ON/STANDBY o som desliga-se, mas o aparelho continua a gastar cerca de 7 W e fica na rede. Tirar da tomada nas ausências longas.
 

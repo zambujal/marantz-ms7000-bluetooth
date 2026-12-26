@@ -10,7 +10,7 @@ Ce projet ajoute le **Bluetooth** et un **écran couleur** à une Marantz Consol
 
 - La Marantz a déjà une entrée pour brancher d'autres appareils : **LINE IN** (les prises RCA à l'arrière).
 - On ajoute une petite carte (l'**ESP32**) qui reçoit la musique du téléphone par Bluetooth et la livre sur cette même entrée.
-- L'écran d'origine est cassé. L'ESP32 « écoute » ce que la Marantz voulait afficher et le dessine sur le nouvel écran.
+- L'écran d'origine est en panne. L'ESP32 « écoute » ce que la Marantz voulait afficher et le dessine sur le nouvel écran.
 
 ```mermaid
 flowchart LR
@@ -37,7 +37,7 @@ Les guides existent en portugais et en français. Les textes imprimés sur les c
 
 | Fichier ou dossier | À quoi ça sert |
 |---|---|
-| [REPARACAO.fr.md](REPARACAO.fr.md) | **Réparer une Consolette :** les pannes, la résine de l'alimentation, l'écran qui se casse et la nouvelle alimentation, sans jargon |
+| [REPARACAO.fr.md](REPARACAO.fr.md) | **Réparer une Consolette :** les pannes, la résine de l'alimentation, l'écran qui se met en court-circuit et la nouvelle alimentation, sans jargon |
 | [MONTAGEM.fr.md](MONTAGEM.fr.md) | Le montage pas à pas |
 | [COMPRAS.fr.md](COMPRAS.fr.md) | Ce qu'il faut acheter |
 | [TESTES.fr.md](TESTES.fr.md) | Ce qu'il faut mesurer avant de mettre le courant |
@@ -67,7 +67,7 @@ Les guides existent en portugais et en français. Les textes imprimés sur les c
 ## Ce qu'on sait déjà de la panne
 
 - **Alimentation d'origine :** en panne. La vieille colle, avec l'humidité, s'est mise à conduire le courant. Elle sera remplacée par une neuve de 24 V, RECOM RACM65S-24SK/277, achetée chez Bürklin (article 33C6388). Sa carte n'est pas encore dessinée. Plus de détails dans [REPARACAO.fr.md](REPARACAO.fr.md).
-- **Écran d'origine :** cassé et en court-circuit. Le câble de la vitre cassée reste **débranché**.
+- **Écran d'origine :** l'OLED s'est mis en court-circuit (le verre n'est pas cassé). La nappe de l'OLED en panne reste **débranchée**.
 - **Entrée RCA :** elle ne marchait pas parce que le petit câble de l'horloge (CON9) était cassé. Avec deux fils provisoires, elle a bien marché. Il manque le câble définitif, U.FL vers U.FL.
 - **Veille :** avec le bouton ON/STANDBY, le son se coupe mais l'appareil consomme toujours environ 7 W et reste sur le réseau. Le débrancher de la prise pour les longues absences.
 
