@@ -1,3 +1,5 @@
+**Português** · [Français](COMPRAS.fr.md)
+
 # O que comprar
 
 Não encomendar as placas antes da lista de verificações do [README](README.md).
@@ -65,7 +67,7 @@ BM08B-SRSS-TB 7
 BM03B-SRSS-TB 2
 CL31A226KAHNNNE 2
 1N5819HW-7-F 5
-AO3400A 5
+AO3400A 10
 CL21B104KBCNNNC 10
 CC0805KRX7R9BB103 10
 L-934QBC-D 3

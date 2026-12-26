@@ -1,3 +1,5 @@
+**Português** · [Français](NOTAS_TECNICAS.fr.md)
+
 # Notas técnicas
 
 ## CON5 da Marantz (8 vias, passo 1,0 mm)
@@ -56,6 +58,10 @@ O ecrã responde no endereço I²C 0x3C. A Marantz manda o desenho mesmo sem res
 ## LCD
 
 Referências com o mesmo módulo: [hack-calc](https://github.com/adithya-in/hack-calc) e [forgeui-hw-st7789-284x76-wide](https://github.com/RTechAI/forgeui-hw-st7789-284x76-wide). Imagem desviada 82 colunas e 18 linhas. Confirmar no módulo real.
+
+## Alimentação
+
+O ESP32 e o LCD são alimentados pelos 5 V da CON5 (pino 2), através do díodo D1. Medido no aparelho: com o botão ON/STANDBY os 5 V continuam presentes e a Marantz gasta na mesma cerca de 7 W.
 
 ## Cuidados para o programa
 

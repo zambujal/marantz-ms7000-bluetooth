@@ -24,9 +24,9 @@ MONTAGEM
    Depois de soldado tapa os 2 parafusos do lado do LED.
 
 LIGACOES
-PLAQUINHA rev G (pasta ../plaquinha_con5, 22,9 x 22,6 mm, junto a CON5). Encomenda-se em separado. COBRE SO POR CIMA.
+PLAQUINHA rev G (pasta ../plaquinha_con5, 22,9 x 22,6 mm, junto a CON5). Encomenda-se em separado ou no painel. COBRE SO POR CIMA.
     J1  recebe o cabo original da placa RCA. Ponto = pino 1.
-    J2  cabo JST SH 1,0 8P com ficha nas duas pontas, 5 a 10 cm, para a CON5.
+    J2  cabo JST SH 1,0 8P com ficha nas duas pontas, 15 cm, para a CON5.
         PINO 1 COM PINO 1. Confirmar por continuidade: trocado = 3,3 V em curto a massa.
     J3  cabo JST SH 1,0 8P com ficha nas duas pontas, 15 cm, para a J4 da placa do ESP32. Pino 1 com pino 1.
     R1 a R5 sao 1206. R5 e uma ponte de 0 ohm. O RCA toca por R1 mesmo sem a placa do ESP32.

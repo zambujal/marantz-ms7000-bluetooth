@@ -1,3 +1,5 @@
+**Português** · [Français](MONTAGEM.fr.md)
+
 # Montagem passo a passo
 
 Aparelho **desligado da tomada**.

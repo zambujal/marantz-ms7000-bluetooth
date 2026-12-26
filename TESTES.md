@@ -1,3 +1,5 @@
+**Português** · [Français](TESTES.fr.md)
+
 # Testes com o multímetro
 
 ## Plaquinha, solta e sem cabos

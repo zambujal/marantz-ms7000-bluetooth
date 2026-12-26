@@ -1,8 +1,10 @@
+**Português** · [Français](README.fr.md)
+
 # Marantz Consolette MS7000: Bluetooth e ecrã novo
 
 Este projeto dá **Bluetooth** e um **ecrã a cores** a uma Marantz Consolette MS7000, sem estragar nada do que ela já faz. A entrada RCA, o AirPlay e a rádio continuam a funcionar.
 
-> **Estado (25/12/2026): as placas estão desenhadas, mas ainda não foram fabricadas nem testadas. O programa do ESP32 ainda não existe.** Não encomendar antes de fazer a [lista de verificações](#antes-de-encomendar).
+> **Estado (26/12/2026): as placas estão desenhadas, mas ainda não foram fabricadas nem testadas. O programa do ESP32 ainda não existe.** Não encomendar antes de fazer a [lista de verificações](#antes-de-encomendar).
 
 ## A ideia, sem palavras difíceis
 
@@ -31,13 +33,15 @@ flowchart LR
 
 ## O que há aqui
 
-| Pasta | Para que serve |
+Os guias existem em português e em francês.
+
+| Ficheiro ou pasta | Para que serve |
 |---|---|
 | [MONTAGEM.md](MONTAGEM.md) | Montar passo a passo |
 | [COMPRAS.md](COMPRAS.md) | O que comprar |
 | [TESTES.md](TESTES.md) | O que medir antes de ligar a corrente |
 | [NOTAS_TECNICAS.md](NOTAS_TECNICAS.md) | Pinos e sinais, para quem percebe |
-| `placas/` | As duas placas em KiCad. Os dois ficheiros `ENCOMENDAR_...zip` são os que se mandam para a fábrica |
+| `placas/` | As placas em KiCad. Os ficheiros `ENCOMENDAR_...zip` são os que se mandam para a fábrica |
 | `imprimir/` | Folha à escala real, para experimentar em papel |
 | `ferramentas/` | Programas usados para estudar o aparelho |
 
@@ -64,6 +68,7 @@ flowchart LR
 - **Fonte original:** avariou. A cola velha, com humidade, passou a conduzir corrente. Vai uma nova de 24 V (RECOM RACM65S-24SK/277). A placa para ela ainda não está desenhada.
 - **Ecrã original:** partido e em curto. O cabo do vidro partido fica **desligado**.
 - **Entrada RCA:** não tocava porque o cabo fininho do relógio (CON9) estava partido. Com dois fios provisórios tocou bem. Falta o cabo definitivo, U.FL para U.FL.
+- **Standby:** com o botão ON/STANDBY o som desliga-se, mas o aparelho continua a gastar cerca de 7 W e fica na rede. Tirar da tomada nas ausências longas.
 
 ## Segurança
 
