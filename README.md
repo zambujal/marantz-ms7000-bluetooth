@@ -2,7 +2,7 @@
 
 # Marantz Consolette MS7000: Bluetooth e ecrã novo
 
-Este projeto dá **Bluetooth** e um **ecrã a cores** a uma Marantz Consolette MS7000, sem estragar nada do que ela já faz. A entrada RCA, o AirPlay e a rádio continuam a funcionar.
+Este projeto dá **Bluetooth** e um **ecrã a cores** a uma Marantz Consolette MS7000, sem estragar nada do que ela já faz. De origem, este modelo **não tem Bluetooth**. A entrada RCA, o AirPlay e a rádio continuam a funcionar.
 
 > **Estado (26/12/2026): as placas estão desenhadas, mas ainda não foram fabricadas nem testadas. O programa do ESP32 ainda não existe.** Não encomendar antes de fazer a [lista de verificações](#antes-de-encomendar).
 

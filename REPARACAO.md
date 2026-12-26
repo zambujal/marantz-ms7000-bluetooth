@@ -79,6 +79,22 @@ Quem comprar a peça original deve tirar a resina das zonas críticas antes de a
 
 > **Atenção:** a fonte trabalha com 230 V. Este aparelho não tem fio de terra, por isso os 230 V têm de ficar bem isolados da chapa. Quem não tem prática com a tensão da rede deve pedir a alguém que tenha.
 
+## O que este modelo não tem
+
+**Não tem Bluetooth.** A Consolette saiu de fábrica só com AirPlay, rádio da Internet, USB, base do iPod e entrada RCA. Quem não usa aparelhos da Apple fica sem maneira simples de tocar música do telemóvel. Neste projeto o Bluetooth é acrescentado por nós, com uma placa nova.
+
+**Já quase não tem suporte.** É um modelo antigo, e isso nota-se:
+
+- A aplicação "Marantz Consolette" para Android não é atualizada desde 2021 (versão 1.0.4). Aqui não se conseguiu pô-la a funcionar.
+- Sem a aplicação não se mudam as 6 rádios guardadas nos botões.
+- As peças originais demoram: 7 a 8 semanas para a fonte.
+
+**O que se fez para contornar isto:**
+
+- O Bluetooth e o ecrã novo deixam de depender da aplicação e de peças da Marantz.
+- Na pasta `ferramentas/` há um programa, `radio_marantz.py`, que abre uma página no computador para escolher rádios e mandá-las tocar na Marantz.
+- Este guia e os desenhos das placas ficam aqui, para quem precisar.
+
 ## O que este projeto acrescenta
 
 - **Bluetooth**, para tocar música do telemóvel sem fios.

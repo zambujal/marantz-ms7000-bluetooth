@@ -79,6 +79,22 @@ Si vous achetez la pièce d'origine, enlevez la résine des zones critiques avan
 
 > **Attention :** l'alimentation travaille en 230 V. Cet appareil n'a pas de fil de terre, donc le 230 V doit rester bien isolé de la tôle. Sans habitude de la tension du secteur, mieux vaut demander à quelqu'un qui en a.
 
+## Ce que ce modèle n'a pas
+
+**Il n'a pas le Bluetooth.** La Consolette est sortie d'usine avec seulement l'AirPlay, la radio Internet, l'USB, la station d'accueil iPod et l'entrée RCA. Sans appareil Apple, il n'y a pas de moyen simple de jouer la musique du téléphone. Dans ce projet, c'est nous qui ajoutons le Bluetooth, avec une nouvelle carte.
+
+**Il n'a presque plus de support.** C'est un modèle ancien, et cela se voit :
+
+- L'application « Marantz Consolette » pour Android n'est plus mise à jour depuis 2021 (version 1.0.4). Ici, on n'a pas réussi à la faire fonctionner.
+- Sans l'application, on ne peut pas changer les 6 radios enregistrées sur les boutons.
+- Les pièces d'origine sont longues à obtenir : 7 à 8 semaines pour l'alimentation.
+
+**Ce qui a été fait pour contourner cela :**
+
+- Le Bluetooth et le nouvel écran ne dépendent plus de l'application ni des pièces Marantz.
+- Le dossier `ferramentas/` contient un programme, `radio_marantz.py`, qui ouvre une page sur l'ordinateur pour choisir des radios et les faire jouer sur la Marantz.
+- Ce guide et les plans des cartes restent ici, pour ceux qui en auront besoin.
+
 ## Ce que ce projet ajoute
 
 - **Le Bluetooth**, pour jouer la musique du téléphone sans fil.
