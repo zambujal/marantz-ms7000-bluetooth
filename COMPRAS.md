@@ -2,6 +2,10 @@
 
 Não encomendar as placas antes da lista de verificações do [README](README.md).
 
+**Placas numa só encomenda:** `placas/ENCOMENDAR_painel_marantz_gerbers.zip` junta a placa grande e 2 plaquinhas (79,9 × 54 mm, 2 camadas, 1,6 mm). Partem-se pelo picotado e limam-se as bordas. Quem o usar não precisa dos outros dois zips.
+
+![Painel](imagens/painel_lado_das_pecas.png)
+
 ## Placa do ESP32
 
 | Peça | Quantidade |
