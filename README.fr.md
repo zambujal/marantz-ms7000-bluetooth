@@ -76,3 +76,13 @@ Les guides existent en portugais et en français. Les textes imprimés sur les c
 - Débrancher **de la prise** avant toute intervention.
 - L'alimentation travaille en 230 V. Même débranchée, ses condensateurs peuvent rester chargés.
 - Inverser la broche 1 d'un câble peut griller la Marantz. Toujours vérifier au multimètre.
+
+## Licence
+
+Copyright 2026 Zambujal.
+
+Ce projet est du matériel libre, sous licence **CERN-OHL-P v2** (permissive) : il peut être copié, modifié, fabriqué et vendu, à condition de conserver les mentions d'auteur et de licence. Le texte complet se trouve dans [LICENSE](LICENSE).
+
+Il est fourni tel quel, **sans aucune garantie**. Le monter se fait à vos risques et périls, surtout pour la partie en 230 V.
+
+Marantz et Consolette sont des marques de leurs propriétaires. Ce projet n'a aucun lien avec Marantz.

@@ -76,3 +76,13 @@ Os guias existem em português e em francês.
 - Desligar **da tomada** antes de mexer.
 - A fonte trabalha com 230 V. Mesmo desligada, os condensadores podem guardar carga.
 - Trocar o pino 1 de um cabo pode queimar a Marantz. Confirmar sempre com o multímetro.
+
+## Licença
+
+Copyright 2026 Zambujal.
+
+Este projeto é hardware aberto, com a licença **CERN-OHL-P v2** (permissiva): pode ser copiado, alterado, fabricado e vendido, desde que se mantenham os avisos de autoria e de licença. O texto completo está em [LICENSE](LICENSE).
+
+É fornecido tal como está, **sem qualquer garantia**. Quem o montar fá-lo por sua conta e risco, sobretudo na parte dos 230 V.
+
+Marantz e Consolette são marcas dos seus donos. Este projeto não tem ligação à Marantz.
