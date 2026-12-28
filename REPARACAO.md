@@ -2,6 +2,14 @@
 
 # Reparar uma Marantz Consolette MS7000
 
+> ⚠️ **Aviso: tensões perigosas e sem responsabilidade do autor**
+>
+> - Este aparelho trabalha com **230 V da rede**. Um erro pode matar ou provocar um incêndio.
+> - A fonte de alimentação guarda carga **mesmo depois de desligada da tomada**.
+> - Lá dentro há ainda 24 V com corrente suficiente para queimar pistas e peças.
+> - Trabalhar **sempre com a ficha fora da tomada**. Quem não tem prática com a tensão da rede não deve mexer na fonte.
+> - Este projeto é partilhado para quem o quiser usar, **tal como está e sem qualquer garantia**. O autor **não se responsabiliza** por danos em pessoas, no aparelho ou noutros bens. Quem o seguir fá-lo por sua conta e risco.
+
 Guia para quem tem uma Consolette avariada e a quer pôr a funcionar. Está escrito sem linguagem técnica. Conta o que avariou neste aparelho, como se descobriu e o que se trocou.
 
 > **Estado em 26/12/2026:** as avarias estão encontradas e as peças compradas. Falta montar a fonte nova e fabricar as placas do Bluetooth. Este guia vai sendo atualizado.

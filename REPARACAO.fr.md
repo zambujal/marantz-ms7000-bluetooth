@@ -2,6 +2,14 @@
 
 # Réparer une Marantz Consolette MS7000
 
+> ⚠️ **Avertissement : tensions dangereuses, aucune responsabilité de l'auteur**
+>
+> - Cet appareil fonctionne sur le **230 V du secteur**. Une erreur peut tuer ou provoquer un incendie.
+> - L'alimentation reste chargée **même après avoir été débranchée de la prise**.
+> - À l'intérieur, il y a aussi du 24 V, avec assez de courant pour brûler des pistes et des composants.
+> - Travailler **toujours avec la fiche hors de la prise**. Sans habitude de la tension du secteur, il ne faut pas toucher à l'alimentation.
+> - Ce projet est partagé pour ceux qui veulent s'en servir, **tel quel et sans aucune garantie**. L'auteur **décline toute responsabilité** pour les dommages aux personnes, à l'appareil ou à d'autres biens. Le suivre se fait à vos risques et périls.
+
 Guide pour ceux qui ont une Consolette en panne et veulent la remettre en marche. Il est écrit sans jargon technique. Il raconte ce qui est tombé en panne sur cet appareil, comment on l'a trouvé et ce qu'on a remplacé.
 
 > **État au 26/12/2026 :** les pannes sont trouvées et les pièces achetées. Il reste à monter la nouvelle alimentation et à faire fabriquer les cartes du Bluetooth. Ce guide est mis à jour au fur et à mesure.

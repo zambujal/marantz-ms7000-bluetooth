@@ -2,6 +2,14 @@
 
 # Marantz Consolette MS7000: Bluetooth e ecrã novo
 
+> ⚠️ **Aviso: tensões perigosas e sem responsabilidade do autor**
+>
+> - Este aparelho trabalha com **230 V da rede**. Um erro pode matar ou provocar um incêndio.
+> - A fonte de alimentação guarda carga **mesmo depois de desligada da tomada**.
+> - Lá dentro há ainda 24 V com corrente suficiente para queimar pistas e peças.
+> - Trabalhar **sempre com a ficha fora da tomada**. Quem não tem prática com a tensão da rede não deve mexer na fonte.
+> - Este projeto é partilhado para quem o quiser usar, **tal como está e sem qualquer garantia**. O autor **não se responsabiliza** por danos em pessoas, no aparelho ou noutros bens. Quem o seguir fá-lo por sua conta e risco.
+
 Este projeto dá **Bluetooth** e um **ecrã a cores** a uma Marantz Consolette MS7000, sem estragar nada do que ela já faz. De origem, este modelo **não tem Bluetooth**. A entrada RCA, o AirPlay e a rádio continuam a funcionar.
 
 > **Estado (26/12/2026): as placas estão desenhadas, mas ainda não foram fabricadas nem testadas. O programa do ESP32 ainda não existe.** Não encomendar antes de fazer a [lista de verificações](#antes-de-encomendar).
