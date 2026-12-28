@@ -1,146 +1,146 @@
-**Português** · [Français](REPARACAO.fr.md)
+**Français** · [Português](REPARACAO.pt.md)
 
-# Reparar uma Marantz Consolette MS7000
+# Réparer une Marantz Consolette MS7000
 
-> ⚠️ **Aviso: tensões perigosas e sem responsabilidade do autor**
+> ⚠️ **Avertissement : tensions dangereuses, aucune responsabilité de l'auteur**
 >
-> - Este aparelho trabalha com **230 V da rede**. Um erro pode matar ou provocar um incêndio.
-> - A fonte de alimentação guarda carga **mesmo depois de desligada da tomada**.
-> - Lá dentro há ainda 24 V com corrente suficiente para queimar pistas e peças.
-> - Trabalhar **sempre com a ficha fora da tomada**. Quem não tem prática com a tensão da rede não deve mexer na fonte.
-> - Este projeto é partilhado para quem o quiser usar, **tal como está e sem qualquer garantia**. O autor **não se responsabiliza** por danos em pessoas, no aparelho ou noutros bens. Quem o seguir fá-lo por sua conta e risco.
+> - Cet appareil fonctionne sur le **230 V du secteur**. Une erreur peut tuer ou provoquer un incendie.
+> - L'alimentation reste chargée **même après avoir été débranchée de la prise**.
+> - À l'intérieur, il y a aussi du 24 V, avec assez de courant pour brûler des pistes et des composants.
+> - Travailler **toujours avec la fiche hors de la prise**. Sans habitude de la tension du secteur, il ne faut pas toucher à l'alimentation.
+> - Ce projet est partagé pour ceux qui veulent s'en servir, **tel quel et sans aucune garantie**. L'auteur **décline toute responsabilité** pour les dommages aux personnes, à l'appareil ou à d'autres biens. Le suivre se fait à vos risques et périls.
 
-Guia para quem tem uma Consolette avariada e a quer pôr a funcionar. Está escrito sem linguagem técnica. Conta o que avariou neste aparelho, como se descobriu e o que se trocou.
+Guide pour ceux qui ont une Consolette en panne et veulent la remettre en marche. Il est écrit sans jargon technique. Il raconte ce qui est tombé en panne sur cet appareil, comment on l'a trouvé et ce qu'on a remplacé.
 
-> **Estado em 26/12/2026:** as avarias estão encontradas e as peças compradas. Falta montar a fonte nova e fabricar as placas do Bluetooth. Este guia vai sendo atualizado.
+> **État au 26/12/2026 :** les pannes sont trouvées et les pièces achetées. Il reste à monter la nouvelle alimentation et à faire fabriquer les cartes du Bluetooth. Ce guide est mis à jour au fur et à mesure.
 
-## Os sintomas e as causas
+## Les symptômes et les causes
 
-Neste aparelho havia três avarias. Nenhuma era nas colunas nem no amplificador.
+Cet appareil avait trois pannes. Aucune ne touchait les haut-parleurs ni l'amplificateur.
 
-| Sintoma | Causa | Solução |
+| Symptôme | Cause | Solution |
 |---|---|---|
-| **Não liga, nem dá sinal de vida** | A fonte de alimentação avariou | Fonte nova (ver abaixo) |
-| **Ecrã apagado**, mas a luz azul acende | O ecrã OLED avariou: entrou em curto-circuito | Ecrã novo, ou o ecrã a cores deste projeto (ver abaixo) |
-| **Entrada RCA (LINE IN) muda** | Um cabinho interno muito fino estava partido | Cabo novo, com fichas U.FL nas duas pontas |
+| **Ne s'allume pas, aucun signe de vie** | L'alimentation est en panne | Alimentation neuve (voir plus bas) |
+| **Écran éteint**, mais la lumière bleue s'allume | L'écran OLED est en panne : il s'est mis en court-circuit | Écran neuf, ou l'écran couleur de ce projet (voir plus bas) |
+| **Entrée RCA (LINE IN) muette** | Un petit câble interne très fin était cassé | Câble neuf, avec des fiches U.FL aux deux bouts |
 
-Se a sua não liga, **comece pela fonte**. É a avaria mais provável e a mais fácil de confirmar.
+Si la vôtre ne s'allume pas, **commencez par l'alimentation**. C'est la panne la plus probable et la plus facile à confirmer.
 
-## A resina que estraga a fonte
+## La résine qui abîme l'alimentation
 
-A **fonte de alimentação** é a peça que transforma os 230 V da tomada nos 24 V de que o aparelho precisa. É uma placa à parte, dentro de uma caixa de plástico.
+L'**alimentation** est la pièce qui transforme le 230 V de la prise en 24 V, la tension dont l'appareil a besoin. C'est une carte à part, dans un boîtier en plastique.
 
-Na fábrica, as peças maiores da fonte foram seguras com uma **resina amarela** (uma cola), para não abanarem no transporte. Nova, essa resina é clara e não conduz eletricidade.
+À l'usine, les plus grosses pièces de l'alimentation ont été fixées avec une **résine jaune** (une colle), pour qu'elles ne bougent pas pendant le transport. Neuve, cette résine est claire et ne conduit pas l'électricité.
 
-O problema vem com os anos:
+Le problème vient avec les années :
 
-1. Com o calor da fonte, a resina **escurece**: passa de amarelo-claro a castanho.
-2. Envelhecida, **absorve a humidade do ar**.
-3. Húmida, **passa a conduzir corrente** entre as peças onde está encostada, e ataca o metal das pernas e das pistas.
+1. Avec la chaleur de l'alimentation, la résine **fonce** : elle passe du jaune clair au brun.
+2. Vieillie, elle **absorbe l'humidité de l'air**.
+3. Humide, elle **se met à conduire le courant** entre les pièces qu'elle touche, et elle attaque le métal des pattes et des pistes.
 
-Na parte da fonte que trabalha com 230 V, isto acaba em curto-circuito. Foi o que aconteceu aqui: a fonte queimou, com um estalo.
+Dans la partie de l'alimentation qui travaille en 230 V, cela finit en court-circuit. C'est ce qui s'est passé ici : l'alimentation a grillé, avec un claquement.
 
-**Como reconhecer:** manchas amareladas ou castanhas, duras, à volta dos condensadores e das bobinas. Quanto mais escura, pior.
+**Comment la reconnaître :** des taches jaunâtres ou brunes, dures, autour des condensateurs et des bobines. Plus elle est foncée, plus c'est grave.
 
-**Onde mais aparece:** neste aparelho a mesma resina também segura alguns cabos junto às fichas da placa principal. Vale a pena tirá-la daí.
+**Où on la trouve encore :** sur cet appareil, la même résine tient aussi quelques câbles près des prises de la carte principale. Mieux vaut l'enlever là aussi.
 
-**Como tirar:** com o aparelho fora da tomada, raspar com um palito ou uma espátula de plástico e limpar o resto com álcool isopropílico. Não usar ferramentas de metal sobre as pistas.
+**Comment l'enlever :** appareil débranché de la prise, gratter avec un cure-dent ou une spatule en plastique, puis nettoyer le reste à l'alcool isopropylique. Pas d'outil métallique sur les pistes.
 
-## O ecrã que entra em curto
+## L'écran qui se met en court-circuit
 
-O ecrã original é um **OLED** pequeno e estreito (RiTdisplay RGC24128022WR001, de 128 × 22 pontos; peça Marantz 924173100200S).
+L'écran d'origine est un petit **OLED** étroit (RiTdisplay RGC24128022WR001, 128 × 22 points ; pièce Marantz 924173100200S).
 
-Neste aparelho o OLED **entrou em curto-circuito** na sua alimentação de 12 V. O vidro não está partido: por fora o ecrã parece bom, mas não acende.
+Sur cet appareil, l'OLED s'est mis en **court-circuit** sur son alimentation 12 V. Le verre n'est pas cassé : de l'extérieur l'écran a l'air intact, mais il ne s'allume pas.
 
-**Como reconhecer:** o ecrã fica todo preto, mas a **luz azul** do logótipo acende, porque tem alimentação à parte. O aparelho funciona na mesma, só não mostra nada.
+**Comment le reconnaître :** l'écran reste tout noir, mais la **lumière bleue** du logo s'allume, car elle a sa propre alimentation. L'appareil marche quand même, il n'affiche simplement rien.
 
-**O que fazer:**
+**Que faire :**
 
-- **Desligar a fita do OLED avariado** da plaquinha do ecrã (ficha CN1) e deixá-la desligada. Assim o curto-circuito sai do caminho.
-- O OLED não tem arranjo. As peças à volta dele foram medidas e estavam boas.
-- **Ecrã original novo:** encontrou-se à venda na pieces-electro.com, referência H153189, por 57,90 €, por encomenda.
-- **Ou o ecrã a cores deste projeto:** um LCD de 2,25" que cabe no mesmo sítio e custa menos. Precisa da placa do ESP32, que "ouve" o que a Marantz queria mostrar e o desenha no ecrã novo.
+- **Débrancher la nappe de l'OLED en panne** de la petite carte de l'écran (prise CN1) et la laisser débranchée. Le court-circuit est ainsi écarté.
+- L'OLED ne se répare pas. Les pièces autour de lui ont été mesurées et étaient en bon état.
+- **Écran d'origine neuf :** on l'a trouvé en vente chez pieces-electro.com, référence H153189, à 57,90 €, sur commande.
+- **Ou l'écran couleur de ce projet :** un LCD de 2,25" qui tient au même endroit et coûte moins cher. Il a besoin de la carte ESP32, qui « écoute » ce que la Marantz voulait afficher et le dessine sur le nouvel écran.
 
-## A mudança da fonte
+## Le changement d'alimentation
 
-**Como confirmar que é a fonte.** A fonte só dá uma coisa ao aparelho: 24 V. Desligando-a e alimentando a placa principal com 24 V de outra fonte, o aparelho arrancou, entrou na rede e tocou música. Ficou provado que o resto estava bom.
+**Comment confirmer que c'est l'alimentation.** Elle ne fournit qu'une chose à l'appareil : du 24 V. Une fois débranchée, et la carte principale alimentée en 24 V par une autre source, l'appareil a démarré, s'est connecté au réseau et a joué de la musique. Preuve que le reste était en bon état.
 
-**As opções.**
+**Les options.**
 
-| | Fonte original | Fonte nova, a escolhida |
+| | Alimentation d'origine | Nouvelle alimentation, celle qui a été choisie |
 |---|---|---|
-| Marca e modelo | Marantz, peça 924639100700M | **RECOM RACM65S-24SK/277** |
-| Tensão de saída | 24 V | 24 V |
-| Corrente | 2,7 A | 2,71 A |
-| Tensão da tomada | 100 a 240 V | 100 a 240 V |
-| Construção | placa aberta, com a resina | bloco fechado e selado |
-| Fusível | na placa | dentro do bloco |
-| Espera | 7 a 8 semanas | poucos dias |
+| Marque et modèle | Marantz, pièce 924639100700M | **RECOM RACM65S-24SK/277** |
+| Tension de sortie | 24 V | 24 V |
+| Courant | 2,7 A | 2,71 A |
+| Tension de la prise | 100 à 240 V | 100 à 240 V |
+| Construction | carte ouverte, avec la résine | bloc fermé et scellé |
+| Fusible | sur la carte | dans le bloc |
+| Délai | 7 à 8 semaines | quelques jours |
 
-A fonte nova dá a mesma tensão e a mesma corrente, por isso o aparelho não nota a diferença. Outra fonte de **24 V e pelo menos 2,7 A** que caiba no lugar também serve.
+La nouvelle alimentation fournit la même tension et le même courant : l'appareil ne voit pas la différence. Une autre alimentation de **24 V et au moins 2,7 A** qui tient à cet emplacement convient aussi.
 
-Quem comprar a peça original deve tirar a resina das zonas críticas antes de a montar, para a avaria não se repetir.
+Si vous achetez la pièce d'origine, enlevez la résine des zones critiques avant de la monter, pour que la panne ne revienne pas.
 
-**Onde se comprou.** Na loja alemã de eletrónica **Bürklin** (buerklin.com), referência de artigo **33C6388**.
+**Où elle a été achetée.** Chez **Bürklin** (buerklin.com), un magasin d'électronique allemand, sous la référence d'article **33C6388**.
 
-**Como se monta.** No sítio da antiga, dentro da caixa de plástico original. Liga-se ao cabo de corrente de um lado e à ficha branca de 6 pinos da placa principal (X1) do outro: 3 pinos são +24 V e 3 são massa. Por fora não se vê nada.
+**Comment elle se monte.** À la place de l'ancienne, dans le boîtier en plastique d'origine. Elle se relie au cordon secteur d'un côté et à la prise blanche à 6 broches de la carte principale (X1) de l'autre : 3 broches pour le +24 V et 3 pour la masse. De l'extérieur on ne voit rien.
 
-> **Atenção:** a fonte trabalha com 230 V. Este aparelho não tem fio de terra, por isso os 230 V têm de ficar bem isolados da chapa. Quem não tem prática com a tensão da rede deve pedir a alguém que tenha.
+> **Attention :** l'alimentation travaille en 230 V. Cet appareil n'a pas de fil de terre, donc le 230 V doit rester bien isolé de la tôle. Sans habitude de la tension du secteur, mieux vaut demander à quelqu'un qui en a.
 
-## O que este modelo não tem
+## Ce que ce modèle n'a pas
 
-**Não tem Bluetooth.** A Consolette saiu de fábrica só com AirPlay, rádio da Internet, USB, base do iPod e entrada RCA. Quem não usa aparelhos da Apple fica sem maneira simples de tocar música do telemóvel. Neste projeto o Bluetooth é acrescentado por nós, com uma placa nova.
+**Il n'a pas le Bluetooth.** La Consolette est sortie d'usine avec seulement l'AirPlay, la radio Internet, l'USB, la station d'accueil iPod et l'entrée RCA. Sans appareil Apple, il n'y a pas de moyen simple de jouer la musique du téléphone. Dans ce projet, c'est nous qui ajoutons le Bluetooth, avec une nouvelle carte.
 
-**Já quase não tem suporte.** É um modelo antigo, e isso nota-se:
+**Il n'a presque plus de support.** C'est un modèle ancien, et cela se voit :
 
-- A aplicação "Marantz Consolette" para Android não é atualizada desde 2021 (versão 1.0.4). Aqui não se conseguiu pô-la a funcionar.
-- Sem a aplicação não se mudam as 6 rádios guardadas nos botões.
-- As peças originais demoram: 7 a 8 semanas para a fonte.
+- L'application « Marantz Consolette » pour Android n'est plus mise à jour depuis 2021 (version 1.0.4). Ici, on n'a pas réussi à la faire fonctionner.
+- Sans l'application, on ne peut pas changer les 6 radios enregistrées sur les boutons.
+- Les pièces d'origine sont longues à obtenir : 7 à 8 semaines pour l'alimentation.
 
-**O que se fez para contornar isto:**
+**Ce qui a été fait pour contourner cela :**
 
-- O Bluetooth e o ecrã novo deixam de depender da aplicação e de peças da Marantz.
-- Na pasta `ferramentas/` há um programa, `radio_marantz.py`, que abre uma página no computador para escolher rádios e mandá-las tocar na Marantz.
-- Este guia e os desenhos das placas ficam aqui, para quem precisar.
+- Le Bluetooth et le nouvel écran ne dépendent plus de l'application ni des pièces Marantz.
+- Le dossier `ferramentas/` contient un programme, `radio_marantz.py`, qui ouvre une page sur l'ordinateur pour choisir des radios et les faire jouer sur la Marantz.
+- Ce guide et les plans des cartes restent ici, pour ceux qui en auront besoin.
 
-## O que este projeto acrescenta
+## Ce que ce projet ajoute
 
-- **Bluetooth**, para tocar música do telemóvel sem fios.
-- **Ecrã novo a cores**, no lugar do antigo, a mostrar o mesmo: a fonte escolhida, o volume, as horas.
+- **Le Bluetooth**, pour jouer la musique du téléphone sans fil.
+- **Un nouvel écran en couleur**, à la place de l'ancien, qui affiche la même chose : la source choisie, le volume, l'heure.
 
-O que o aparelho já fazia continua igual: AirPlay, rádio da Internet, USB, base do iPod e entrada RCA. Os pormenores estão no [README](README.md).
+Ce que l'appareil faisait déjà ne change pas : AirPlay, radio Internet, USB, station d'accueil iPod et entrée RCA. Les détails sont dans le [README](README.md).
 
-## Como se usa o Bluetooth
+## Comment utiliser le Bluetooth
 
-1. Escolher a fonte **LINE IN**: carregar em **FUNCTION** até aparecer "Source" e rodar o botão grande.
-2. Se estiver alguma coisa a tocar nas fichas RCA, ouve-se isso. **Quando o RCA se cala, o Bluetooth entra sozinho.**
-3. **Ligar um telemóvel pela primeira vez:** carregar **3 vezes** seguidas no botão **WPS**, atrás. Depois escolher a Marantz na lista de Bluetooth do telemóvel.
-4. **Esquecer todos os telemóveis:** carregar 3 vezes e, logo a seguir, **4 vezes**.
+1. Choisir la source **LINE IN** : appuyer sur **FUNCTION** jusqu'à voir « Source », puis tourner le gros bouton.
+2. Si quelque chose joue sur les prises RCA, c'est cela qu'on entend. **Quand le RCA se tait, le Bluetooth prend le relais tout seul.**
+3. **Connecter un téléphone pour la première fois :** appuyer **3 fois** de suite sur le bouton **WPS**, à l'arrière. Choisir ensuite la Marantz dans la liste Bluetooth du téléphone.
+4. **Oublier tous les téléphones :** appuyer 3 fois puis, tout de suite après, **4 fois**.
 
-*(É assim que está pensado. O programa ainda não está feito.)*
+*(C'est ce qui est prévu. Le programme n'est pas encore écrit.)*
 
-## O que convém saber sobre este modelo
+## Bon à savoir sur ce modèle
 
-- **Não desliga por completo.** Com o botão ON/STANDBY o som apaga-se, mas o aparelho continua ligado à rede e gasta cerca de 7 W. Em ausências longas, tirar a ficha da tomada.
-- **Pode arrancar com o volume alto.** Baixar o volume antes de pôr música.
-- **Demora um a dois minutos a aparecer na rede** depois de ligado.
-- **Nunca abrir o aparelho ligado à tomada.**
+- **Il ne s'éteint pas complètement.** Avec le bouton ON/STANDBY le son se coupe, mais l'appareil reste connecté au réseau et consomme environ 7 W. Pour une longue absence, le débrancher de la prise.
+- **Il peut démarrer avec le volume fort.** Baisser le volume avant de lancer la musique.
+- **Il met une à deux minutes à apparaître sur le réseau** après l'allumage.
+- **Ne jamais ouvrir l'appareil branché sur la prise.**
 
-## Onde se compraram as peças
+## Où les pièces ont été achetées
 
-| Peça | Loja |
+| Pièce | Magasin |
 |---|---|
-| Fonte RECOM RACM65S-24SK/277 | Bürklin (Alemanha), artigo 33C6388 |
-| Ecrã a cores de 2,25" | Amazon |
-| Fios e fichas pequenas (kit JST SH) | Amazon França |
-| Resistências, condensadores e fichas de soldar | TME (Polónia) |
+| Alimentation RECOM RACM65S-24SK/277 | Bürklin (Allemagne), article 33C6388 |
+| Écran couleur de 2,25" | Amazon |
+| Fils et petits connecteurs (kit JST SH) | Amazon France |
+| Résistances, condensateurs et prises à souder | TME (Pologne) |
 
-A lista completa, com as referências, está em [COMPRAS.md](COMPRAS.md).
+La liste complète, avec les références, se trouve dans [COMPRAS.md](COMPRAS.md).
 
-## O que falta neste projeto
+## Ce qu'il reste à faire dans ce projet
 
-- [ ] Montar a fonte nova
-- [ ] Fabricar e montar as duas placas
-- [ ] Pôr o cabo novo da entrada RCA
-- [ ] Fazer e testar o programa do Bluetooth e do ecrã
-- [ ] Fechar o aparelho e testar tudo durante umas horas
+- [ ] Monter la nouvelle alimentation
+- [ ] Faire fabriquer et monter les deux cartes
+- [ ] Poser le câble neuf de l'entrée RCA
+- [ ] Écrire et tester le programme du Bluetooth et de l'écran
+- [ ] Refermer l'appareil et tout tester pendant quelques heures

@@ -1,60 +1,62 @@
-**Português** · [Français](MONTAGEM.fr.md)
+**Français** · [Português](MONTAGEM.pt.md)
 
-# Montagem passo a passo
+# Montage pas à pas
 
-Aparelho **desligado da tomada**.
+Appareil **débranché de la prise**.
 
-**Para não te perderes:** no aparelho, visto de trás, o LED e o ESP32 ficam em **baixo**, a ficha da fita em **cima à esquerda** e o USB para a **direita**. As letras da placa leem-se direitas ao contrário disto, com o LED para cima.
+**Pour s'y retrouver :** dans l'appareil, vu de l'arrière, la LED et l'ESP32 sont en **bas**, la prise de la nappe en **haut à gauche** et l'USB vers la **droite**. Les textes de la carte se lisent à l'endroit dans l'autre sens, avec la LED en haut.
 
-## 1. Plaquinha
+Les textes imprimés sur les cartes sont en portugais. Ils sont cités ici tels quels.
 
-1. Soldar as 5 resistências. **Não trocar a R1 com a R5**, senão o Bluetooth não se ouve em condições.
+## 1. Petite carte
 
-   | Peça | Valor | Escrito na peça |
+1. Souder les 5 résistances. **Ne pas intervertir R1 et R5**, sinon le Bluetooth s'entend mal.
+
+   | Pièce | Valeur | Marquage |
    |---|---|---|
    | R1, R2 | 1 kΩ | 102 ou 1001 |
    | R3, R4 | 100 Ω | 101 ou 1000 |
    | R5 | 0 Ω | 0 ou 000 |
 
-2. Soldar as 3 fichas iguais.
-3. Fazer os testes da plaquinha em [TESTES.md](TESTES.md).
+2. Souder les 3 prises identiques.
+3. Faire les tests de la petite carte décrits dans [TESTES.md](TESTES.md).
 
-## 2. Placa do ESP32
+## 2. Carte ESP32
 
-1. Soldar as peças pequenas, todas do lado onde está escrito **"<< USB"**. A **R12 não se monta**.
-2. Díodo D1: a risca vai para o lado escrito **RISCA (+5V)**.
-3. Soldar a ficha da fita, tirada da placa velha: **CONTACTOS** para o lado do ESP32, **AZUL** para o lado oposto. Ela também cabe ao contrário, por isso confirmar duas vezes.
-4. LED azul de 3 mm: a cabeça sai pelo lado do plástico. A perna **curta** vai para o furo **quadrado** (K).
-5. Soldar as 3 fichas SH: **PLAQUINHA CON5** (8 pinos), **LCD** (8 pinos) e **WPS** (3 pinos). As filas de furos com os mesmos nomes ficam vazias, são reserva.
-6. Soldar as duas barras de 19 pinos e cortar rentes as pontas do lado do plástico.
-7. Aparafusar a placa ao plástico com os 4 parafusos de 2 mm.
-8. **Programar e testar o ESP32 antes de o soldar.** Depois tapa 2 dos parafusos.
-9. Pôr o ESP32 com o módulo virado para fora e o USB do lado da seta. Conferir os cantos: 5V com 5V, 3V3 com 3V3, CLK com CLK, GND com GND.
+1. Souder les petites pièces, toutes du côté où il est écrit **« << USB »**. La **R12 ne se monte pas**.
+2. Diode D1 : le trait va du côté marqué **RISCA (+5V)** (« trait »).
+3. Souder la prise de la nappe, récupérée sur l'ancienne carte : **CONTACTOS** (contacts) vers l'ESP32, **AZUL** (bleu) du côté opposé. Elle entre aussi à l'envers, donc vérifier deux fois.
+4. LED bleue de 3 mm : la tête sort du côté du plastique. La patte **courte** va dans le trou **carré** (K).
+5. Souder les 3 prises SH : **PLAQUINHA CON5** (8 broches), **LCD** (8 broches) et **WPS** (3 broches). Les rangées de trous qui portent les mêmes noms restent vides : c'est une réserve.
+6. Souder les deux barrettes de 19 broches et couper les pointes à ras du côté du plastique.
+7. Visser la carte sur le plastique avec les 4 vis de 2 mm.
+8. **Programmer et tester l'ESP32 avant de le souder.** Ensuite, il recouvre 2 des vis.
+9. Poser l'ESP32 avec le module vers l'extérieur et l'USB du côté de la flèche. Vérifier les coins : 5V avec 5V, 3V3 avec 3V3, CLK avec CLK, GND avec GND.
 
-### Soldado ou com encaixe?
+### Soudé ou sur support ?
 
-| | Altura total |
+| | Hauteur totale |
 |---|---|
-| Soldado nos pinos | cerca de 9 mm |
-| Encaixe baixo de 5 mm, com o plástico preto dos pinos retirado | cerca de 11,5 mm |
+| Soudé sur les broches | environ 9 mm |
+| Support bas de 5 mm, en retirant le plastique noir des broches | environ 11,5 mm |
 
-A placa é a mesma nos dois casos.
+La carte est la même dans les deux cas.
 
-![Vista de lado](imagens/altura_11mm_de_lado.png)
+![Vue de côté](imagens/altura_11mm_de_lado.png)
 
-## 3. Ligar tudo
+## 3. Tout brancher
 
-| De | Para |
+| De | Vers |
 |---|---|
-| Cabo original das fichas RCA | plaquinha, **DA PLACA RCA** |
-| Plaquinha, **MARANTZ CON5** | ficha CON5 da Marantz |
-| Plaquinha, **ESP32** | placa do ESP32, ficha **PLAQUINHA CON5** |
-| Placa do ESP32, ficha **WPS**, pino 1 | ponto TP64 da Marantz (fio soldado) |
-| Placa do ESP32, ficha **LCD** | módulo do ecrã, pela ordem GND, 3V3, SCL, SDA, RES, DC, CS, BLK |
-| Fita do ecrã da Marantz | ficha da fita (J2) |
+| Câble d'origine des prises RCA | petite carte, **DA PLACA RCA** (« de la carte RCA ») |
+| Petite carte, **MARANTZ CON5** | prise CON5 de la Marantz |
+| Petite carte, **ESP32** | carte ESP32, prise **PLAQUINHA CON5** |
+| Carte ESP32, prise **WPS**, broche 1 | point TP64 de la Marantz (fil soudé) |
+| Carte ESP32, prise **LCD** | module de l'écran, dans l'ordre GND, 3V3, SCL, SDA, RES, DC, CS, BLK |
+| Nappe de l'écran de la Marantz | prise de la nappe (J2) |
 
-Em todos os cabos, o **pino 1 liga ao pino 1**. Está marcado com um ponto e um "1".
+Sur tous les câbles, la **broche 1 va sur la broche 1**. Elle est repérée par un point et un « 1 ».
 
-Os cabos fazem-se com o kit de fios já cravados: meter cada contacto na ficha até dar **clique**, uma cor por pino, sempre pela mesma ordem.
+Les câbles se font avec le kit de fils déjà sertis : enfoncer chaque contact dans le boîtier jusqu'au **clic**, une couleur par broche, toujours dans le même ordre.
 
-A fila **PLACA OLED** fica vazia. Só serve se a ficha da fita não se aproveitar.
+La rangée **PLACA OLED** reste vide. Elle ne sert que si la prise de la nappe n'est pas récupérable.

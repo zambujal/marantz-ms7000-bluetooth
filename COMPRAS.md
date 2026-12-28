@@ -1,66 +1,66 @@
-**Português** · [Français](COMPRAS.fr.md)
+**Français** · [Português](COMPRAS.pt.md)
 
-# O que comprar
+# Ce qu'il faut acheter
 
-Não encomendar as placas antes da lista de verificações do [README](README.md).
+Ne pas commander les cartes avant la liste de vérifications du [README](README.md).
 
-**Placas numa só encomenda:** `placas/ENCOMENDAR_painel_marantz_gerbers.zip` junta a placa grande e 2 plaquinhas (79,9 × 54 mm, 2 camadas, 1,6 mm). Partem-se pelo picotado e limam-se as bordas. Quem o usar não precisa dos outros dois zips.
+**Les cartes en une seule commande :** `placas/ENCOMENDAR_painel_marantz_gerbers.zip` réunit la grande carte et 2 petites cartes (79,9 × 54 mm, 2 couches, 1,6 mm). On les sépare le long des trous prédécoupés, puis on lime les bords. Avec ce fichier, les deux autres zips sont inutiles.
 
-![Painel](imagens/painel_lado_das_pecas.png)
+![Panneau](imagens/painel_lado_das_pecas.png)
 
-## Placa do ESP32
+## Carte ESP32
 
-| Peça | Quantidade |
+| Pièce | Quantité |
 |---|---|
 | ESP32-DEV-KIT-WROVER-IE (Waveshare) | 1 |
-| Ecrã TFT 2,25", 76 × 284, ST7789, 8 pinos (**3,3 V, nunca 5 V**) | 1 |
-| Resistência 0805: 33 Ω | 1 |
-| Resistência 0805: 100 Ω | 4 |
-| Resistência 0805: 330 Ω | 1 |
-| Resistência 0805: 1 kΩ | 5 |
-| Resistência 0805: 10 kΩ | 2 |
-| Resistência 0805: 470 kΩ | 1 |
-| Condensador 0805: 100 nF | 3 |
-| Condensador 0805: 10 nF | 1 |
-| Condensador 1206: 22 µF, 10 V, até 1,8 mm de altura | 1 |
-| Díodo B5819W, SOD-123 (**não** usar SS34, é alto demais) | 1 |
-| Transístor AO3400A | 1 |
-| LED azul de 3 mm | 1 |
-| Barra de 19 pinos macho, passo 2,54 mm (costuma vir com o ESP32) | 2 |
-| Ficha JST BM08B-SRSS-TB (plaquinha e LCD) | 2 |
-| Ficha JST BM03B-SRSS-TB (WPS) | 1 |
-| Ficha da fita ACES 50654-01041-001 | **já tirada da placa velha** |
+| Écran TFT 2,25", 76 × 284, ST7789, 8 broches (**3,3 V, jamais 5 V**) | 1 |
+| Résistance 0805 : 33 Ω | 1 |
+| Résistance 0805 : 100 Ω | 4 |
+| Résistance 0805 : 330 Ω | 1 |
+| Résistance 0805 : 1 kΩ | 5 |
+| Résistance 0805 : 10 kΩ | 2 |
+| Résistance 0805 : 470 kΩ | 1 |
+| Condensateur 0805 : 100 nF | 3 |
+| Condensateur 0805 : 10 nF | 1 |
+| Condensateur 1206 : 22 µF, 10 V, 1,8 mm de haut au maximum | 1 |
+| Diode B5819W, SOD-123 (**pas** de SS34, elle est trop haute) | 1 |
+| Transistor AO3400A | 1 |
+| LED bleue de 3 mm | 1 |
+| Barrette de 19 broches mâles, pas de 2,54 mm (souvent livrée avec l'ESP32) | 2 |
+| Prise JST BM08B-SRSS-TB (petite carte et LCD) | 2 |
+| Prise JST BM03B-SRSS-TB (WPS) | 1 |
+| Prise de la nappe ACES 50654-01041-001 | **déjà récupérée sur l'ancienne carte** |
 
-## Plaquinha
+## Petite carte
 
-| Peça | Quantidade |
+| Pièce | Quantité |
 |---|---|
-| Ficha JST BM08B-SRSS-TB | 3 |
-| Resistência 1206: 1 kΩ | 2 |
-| Resistência 1206: 100 Ω | 2 |
-| Resistência 1206: 0 Ω | 1 |
+| Prise JST BM08B-SRSS-TB | 3 |
+| Résistance 1206 : 1 kΩ | 2 |
+| Résistance 1206 : 100 Ω | 2 |
+| Résistance 1206 : 0 Ω | 1 |
 
-## Cabos
+## Câbles
 
-| Cabo | Quantidade |
+| Câble | Quantité |
 |---|---|
-| JST SH 1,0 mm, 8 fios, 15 cm, ficha **nas duas pontas** (plaquinha à CON5, plaquinha ao ESP32) | 2 |
-| JST SH 1,0 mm, 8 fios, ficha **numa ponta** (LCD) | 1 |
-| JST SH 1,0 mm, 3 fios, ficha **numa ponta** (WPS) | 1 |
-| Cabo U.FL para U.FL, 50 Ω (comprimento por medir) | 1 |
-| Fio fino de 28 ou 30 AWG | um pouco |
+| JST SH 1,0 mm, 8 fils, 15 cm, connecteur **aux deux bouts** (petite carte vers CON5, petite carte vers ESP32) | 2 |
+| JST SH 1,0 mm, 8 fils, connecteur **à un seul bout** (LCD) | 1 |
+| JST SH 1,0 mm, 3 fils, connecteur **à un seul bout** (WPS) | 1 |
+| Câble U.FL vers U.FL, 50 Ω (longueur à mesurer) | 1 |
+| Fil fin de 28 ou 30 AWG | un peu |
 
-Os cabos SH saem todos de um kit de fios já cravados nas duas pontas, com fichas de 3 a 12 pinos.
+Tous les câbles SH se font avec un kit de fils déjà sertis aux deux bouts, livré avec des boîtiers de 3 à 12 broches.
 
-Convém comprar umas peças a mais: são pequenas e perdem-se.
+Mieux vaut acheter quelques pièces en plus : elles sont petites et se perdent.
 
-## Se o cabo SH não entrar na CON5
+## Si le câble SH n'entre pas dans la CON5
 
-As fichas da Marantz são ACES e as nossas JST. As medidas batem, e a DigiKey dá a ACES 50228-0084N-001 como substituta da JST BM08B-SRSS-TB, mas ainda ninguém experimentou.
+Les prises de la Marantz sont des ACES et les nôtres des JST. Les mesures correspondent, et DigiKey donne l'ACES 50228-0084N-001 comme remplaçante de la JST BM08B-SRSS-TB, mais personne ne l'a encore essayé.
 
-Plano B, sem mexer na placa da Marantz: cortar ao meio o cabo original das fichas RCA. A ponta com a ficha branca continua a entrar na CON5 e os fios dela soldam-se em **MARANTZ CON5**. A outra metade solda-se em **DA PLACA RCA**.
+Plan B, sans toucher à la carte de la Marantz : couper en deux le câble d'origine des prises RCA. Le bout qui porte le connecteur blanc entre toujours dans la CON5 et ses fils se soudent sur **MARANTZ CON5**. L'autre moitié se soude sur **DA PLACA RCA**.
 
-## Lista para a TME (colar no Quick Buy)
+## Liste pour TME (à coller dans le Quick Buy)
 
 ```
 BM08B-SRSS-TB 7
