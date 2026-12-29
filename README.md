@@ -67,7 +67,7 @@ Les guides existent en français et en portugais. Les noms des fichiers et des d
 ## Avant de commander
 
 - [ ] Imprimer `imprimir/prova_papel_rev_N.pdf` à 100 % et l'essayer dans l'appareil
-- [ ] Un câble JST SH de 1,0 mm à 8 fils entre dans la prise CON5 de la Marantz
+- [x] Un câble JST SH de 1,0 mm à 8 fils entre dans la prise CON5 de la Marantz (essayé le 29/12/2026 : compatible)
 - [ ] L'écran est arrivé et les noms de ses 8 broches correspondent
 - [ ] Les deux rangées de trous de la carte ESP32 sont à 25,4 mm l'une de l'autre
 - [ ] Mesurer la pièce la plus haute de la carte ESP32 (la prise blanche de la batterie est peut-être la plus haute)

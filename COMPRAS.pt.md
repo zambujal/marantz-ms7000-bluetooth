@@ -54,11 +54,11 @@ Os cabos SH saem todos de um kit de fios já cravados nas duas pontas, com ficha
 
 Convém comprar umas peças a mais: são pequenas e perdem-se.
 
-## Se o cabo SH não entrar na CON5
+## O cabo SH e a ficha CON5
 
-As fichas da Marantz são ACES e as nossas JST. As medidas batem, e a DigiKey dá a ACES 50228-0084N-001 como substituta da JST BM08B-SRSS-TB, mas ainda ninguém experimentou.
+As fichas da Marantz são ACES e as nossas JST. As medidas batem, e a DigiKey dá a ACES 50228-0084N-001 como substituta da JST BM08B-SRSS-TB, e o ensaio de 29/12/2026 confirmou: **uma ficha JST SH de 8 pinos entra na CON5 da Marantz.**
 
-Plano B, sem mexer na placa da Marantz: cortar ao meio o cabo original das fichas RCA. A ponta com a ficha branca continua a entrar na CON5 e os fios dela soldam-se em **MARANTZ CON5**. A outra metade solda-se em **DA PLACA RCA**.
+Se um dia não der noutro aparelho, há um plano B, sem mexer na placa da Marantz: cortar ao meio o cabo original das fichas RCA. A ponta com a ficha branca continua a entrar na CON5 e os fios dela soldam-se em **MARANTZ CON5**. A outra metade solda-se em **DA PLACA RCA**.
 
 ## Lista para a TME (colar no Quick Buy)
 

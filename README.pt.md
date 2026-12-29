@@ -67,7 +67,7 @@ Os guias existem em português e em francês.
 ## Antes de encomendar
 
 - [ ] Imprimir `imprimir/prova_papel_rev_N.pdf` a 100 % e experimentar no aparelho
-- [ ] Um cabo JST SH de 1,0 mm e 8 fios entra na ficha CON5 da Marantz
+- [x] Um cabo JST SH de 1,0 mm e 8 fios entra na ficha CON5 da Marantz (experimentado a 29/12/2026: é compatível)
 - [ ] O ecrã chegou e os nomes dos 8 pinos batem certo
 - [ ] As duas filas de furos da placa ESP32 estão a 25,4 mm uma da outra
 - [ ] Medir a peça mais alta da placa ESP32 (a ficha branca da bateria pode ser a mais alta)

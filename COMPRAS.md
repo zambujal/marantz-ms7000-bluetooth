@@ -54,11 +54,11 @@ Tous les câbles SH se font avec un kit de fils déjà sertis aux deux bouts, li
 
 Mieux vaut acheter quelques pièces en plus : elles sont petites et se perdent.
 
-## Si le câble SH n'entre pas dans la CON5
+## Le câble SH et la prise CON5
 
-Les prises de la Marantz sont des ACES et les nôtres des JST. Les mesures correspondent, et DigiKey donne l'ACES 50228-0084N-001 comme remplaçante de la JST BM08B-SRSS-TB, mais personne ne l'a encore essayé.
+Les prises de la Marantz sont des ACES et les nôtres des JST. Les mesures correspondent, et DigiKey donne l'ACES 50228-0084N-001 comme remplaçante de la JST BM08B-SRSS-TB, et l'essai du 29/12/2026 l'a confirmé : **un connecteur JST SH à 8 broches entre dans la CON5 de la Marantz.**
 
-Plan B, sans toucher à la carte de la Marantz : couper en deux le câble d'origine des prises RCA. Le bout qui porte le connecteur blanc entre toujours dans la CON5 et ses fils se soudent sur **MARANTZ CON5**. L'autre moitié se soude sur **DA PLACA RCA**.
+Si un jour ce n'était pas le cas sur un autre appareil, il reste un plan B, sans toucher à la carte de la Marantz : couper en deux le câble d'origine des prises RCA. Le bout qui porte le connecteur blanc entre toujours dans la CON5 et ses fils se soudent sur **MARANTZ CON5**. L'autre moitié se soude sur **DA PLACA RCA**.
 
 ## Liste pour TME (à coller dans le Quick Buy)
 
